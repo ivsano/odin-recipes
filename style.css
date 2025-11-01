@@ -1,0 +1,53 @@
+/* style.css for odin-recipes */
+
+body {
+    background: #e3caca;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+img {
+    width: 300px;
+    height: auto;
+    margin: 10px;
+}
+
+.card {
+    width: 500px;
+    background: #a5999e;
+    margin: 20px auto;
+    padding: 8px;
+}
+
+.title {
+    background: #c8b8bf;
+    padding: 8px;
+    font-size: 32px;
+    margin-bottom: 8px;
+    text-align: center;
+    color: #6c6177;
+}
+
+.unorderedbullet {
+    width: 400px;
+    background: #e9dbdb;
+    padding: 8px 2px;
+    margin-bottom: 8px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.button-container {
+  background: seashell;
+  padding: 8px;
+  text-align: center;
+}
+
+button {
+  display: block;
+  font-size: 16px;
+  background: #ebe1e1;
+  color: #6c6177;
+  border: 1px solid #6c6177;
+  margin: 0px auto;
+  padding: 8px 24px;
+}
